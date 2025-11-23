@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="quiz-container">
+
+  <div class="quiz-heading">
+    <h1>💻 JavaScript Quiz</h1>
+    <!-- <p>Sharpen your skills and test your JS knowledge!</p> -->
+  </div>
+
+  <div id="progress" class="progress-bar">Question 1 of 5</div>
+
+  <div class="question-box">
+    <h2 id="question">Question will appear here</h2>
+    <p id="timer" class="timer">Time Left: 10s</p>
+  </div>
+
+  <div class="options-box">
+    <button id="btnA" onclick="checkAnswer('A')">Option A</button>
+    <button id="btnB" onclick="checkAnswer('B')">Option B</button>
+    <button id="btnC" onclick="checkAnswer('C')">Option C</button>
+    <button id="btnD" onclick="checkAnswer('D')">Option D</button>
+  </div>
+
+  <div id="result" class="result"></div>
+  <div id="score" class="score">Score: 0</div>
+
+  <div class="actions">
+    <button id="next" onclick="nextQuestion()">Next</button>
+    <button id="restart" onclick="restartQuiz()" style="display: none;">Restart</button>
+  </div>
+</div>
+
+
+  <script src="app.js"></script>
+
+</body>
+</html>
